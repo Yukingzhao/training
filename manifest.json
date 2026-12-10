@@ -1,1 +1,1 @@
-{"name":"训练档案","short_name":"训练档案","start_url":"./index.html","display":"standalone","background_color":"#fff7ef","theme_color":"#bd490c","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{"name": "训练档案", "short_name": "训练档案", "start_url": "./index.html", "display": "standalone", "background_color": "#fff7ef", "theme_color": "#bd490c", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
